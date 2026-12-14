@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Football Database | Portfolio</title>
+
+    <link rel="stylesheet" href="../css/common.css" />
+    <link rel="stylesheet" href="../css/project_database.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header>
+      <div class="navigation">
+        <details>
+          <summary>MENU <span>▼</span></summary>
+          <nav>
+            <ul>
+              <li><a href="../index.html">Home</a></li>
+              <li><a href="../about.html">About Me</a></li>
+              <li><a href="../skills.html">Skills</a></li>
+              <li><a href="../projects.html">Projects</a></li>
+              <li>
+                <a href="../development.html">Professional Development</a>
+              </li>
+              <li><a href="../contact.html">Contact</a></li>
+            </ul>
+          </nav>
+        </details>
+      </div>
+
+      <h1>Portfolio | Eguzki Bailli - Ayrault</h1>
+    </header>
+
+    <main class="project-detail">
+      <a href="../projects.html" class="back-link">← Back to Projects</a>
+
+      <h2>Football Database</h2>
+
+      <p class="project-intro">
+        Création d'une base de données consacrée au football permettant
+        d'organiser les pays, les ligues et les équipes. Le projet comprend
+        également une interface web développée avec Python.
+      </p>
+
+      <div class="project-info">
+        <div>
+          <span>Type de projet</span>
+          <p>Projet scolaire</p>
+        </div>
+
+        <div>
+          <span>DATABASE</span>
+          <p>SQLite</p>
+        </div>
+
+        <div>
+          <span>Équipe</span>
+          <p>2 Étudiants</p>
+        </div>
+      </div>
+
+      <section>
+        <div class="section-heading">
+          <span class="section-number">I</span>
+          <h3>Aperçu du Projet</h3>
+        </div>
+
+        <p>
+          Ce projet a été réalisé dans le cadre de la spécialité NSI, en binôme
+          avec Romain Lacornette.
+        </p>
+
+        <p>
+          L'objectif était de concevoir une base de données permettant de
+          classer différentes équipes de football selon leur pays et leur
+          championnat. Nous avons également développé une interface web
+          permettant de consulter les données enregistrées dans la base.
+        </p>
+
+        <p>
+          La base de données utilise SQLite et est reliée à plusieurs programmes
+          Python permettant d'effectuer des requêtes et de générer des pages web
+          dynamiques.
+        </p>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <span class="section-number">II</span>
+          <h3>Objectifs du projet</h3>
+        </div>
+
+        <ul>
+          <li>Concevoir une base de données relationnelle.</li>
+          <li>
+            Organiser les informations autour des pays, des ligues et des
+            équipes.
+          </li>
+          <li>Utiliser SQL pour interroger et manipuler les données.</li>
+          <li>Connecter une base SQLite à des programmes Python.</li>
+          <li>
+            Développer une interface web permettant de consulter les
+            informations.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <span class="section-number">III</span>
+          <h3>Structure base de données</h3>
+        </div>
+
+        <p>
+          La base de données est composée de trois tables principales reliées
+          entre elles.
+        </p>
+
+        <div class="database-grid">
+          <article>
+            <h4>Pays</h4>
+            <p>Contient les noms des différents pays.</p>
+          </article>
+
+          <article>
+            <h4>Ligue</h4>
+            <p>Contient les noms des championnats et leur pays associé.</p>
+          </article>
+
+          <article>
+            <h4>Équipe</h4>
+            <p>Contient les noms des clubs et leur ligue associée.</p>
+          </article>
+        </div>
+
+        <p>
+          Les relations entre les tables permettent de relier chaque équipe à
+          une ligue et chaque ligue à un pays.
+        </p>
+
+        <div class="database-stats">
+          <div>
+            <span>3</span>
+            <p>Countries</p>
+          </div>
+
+          <div>
+            <span>3</span>
+            <p>Leagues</p>
+          </div>
+
+          <div>
+            <span>20</span>
+            <p>Teams</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <span class="section-number">IV</span>
+          <h3>Technologies utilisées</h3>
+        </div>
+
+        <div class="project-technologies">
+          <span>Python</span>
+          <span>SQL</span>
+          <span>SQLite</span>
+          <span>HTML</span>
+          <span>CSS</span>
+        </div>
+
+        <div class="technology-details">
+          <p>
+            <strong>Python :</strong> utilisé pour développer les différents
+            programmes permettant de communiquer avec la base de données.
+          </p>
+
+          <p>
+            <strong>SQL :</strong> utilisé pour effectuer des requêtes,
+            récupérer, trier et rechercher les données.
+          </p>
+
+          <p>
+            <strong>SQLite :</strong> système de gestion de base de données
+            utilisé pour stocker les informations.
+          </p>
+
+          <p>
+            <strong>HTML & CSS :</strong> utilisés pour construire et
+            personnaliser les pages de l'interface web générées par Python.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <span class="section-number">V</span>
+          <h3>Principales Caractéristiques</h3>
+        </div>
+
+        <div class="feature-grid">
+          <article>
+            <h4>Consultation</h4>
+            <p>
+              Consultation d'un tableau regroupant les pays, les ligues et les
+              équipes.
+            </p>
+          </article>
+
+          <article>
+            <h4>recherche de club</h4>
+            <p>Recherche d'un club à partir de son nom.</p>
+          </article>
+
+          <article>
+            <h4>Tri</h4>
+            <p>Tri des données par pays, par ligue ou par nom de club.</p>
+          </article>
+
+          <article>
+            <h4>Interface Web</h4>
+            <p>Génération dynamique de pages HTML à partir de Python.</p>
+          </article>
+        </div>
+
+        <p class="section-note">
+          Des formulaires et des scripts ont également été développés pour
+          essayer d'ajouter des clubs, des ligues et des pays. Cependant, leur
+          fonctionnement complet n'a pas été finalisé durant le projet.
+        </p>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <span class="section-number">VI</span>
+          <h3>Ma Contribution</h3>
+        </div>
+
+        <p>
+          J'ai participé à la conception de la base de données, notamment à la
+          définition des différentes catégories d'informations et à la
+          préparation des premières données.
+        </p>
+
+        <p>
+          J'ai également travaillé sur la programmation en Python et sur la
+          gestion des données liées aux pays, aux ligues et aux équipes.
+        </p>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <span class="section-number">VII</span>
+          <h3>Challenges et Difficultés</h3>
+        </div>
+
+        <p>
+          L'une des principales difficultés rencontrées concernait la création
+          de l'interface web et la génération des pages HTML depuis Python. La
+          mise en forme des pages, notamment l'ajout et le positionnement des
+          images de fond, a également demandé du travail.
+        </p>
+
+        <p>
+          Nous avons aussi rencontré des difficultés pour mettre en place
+          correctement l'ajout de nouvelles données dans la base, une
+          fonctionnalité qui n'a finalement pas été entièrement résolue.
+        </p>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <span class="section-number">VIII</span>
+          <h3>Améliorations possibles</h3>
+        </div>
+
+        <ul>
+          <li>Finaliser l'ajout de nouveaux clubs, ligues et pays.</li>
+          <li>Ajouter davantage d'équipes et de championnats.</li>
+          <li>Créer une nouvelle table consacrée aux joueurs.</li>
+          <li>Ajouter des informations sur les matchs et les historiques.</li>
+          <li>Améliorer l'interface web et son ergonomie.</li>
+        </ul>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <span class="section-number">IX</span>
+          <h3>Ce que j'ai appris</h3>
+        </div>
+
+        <p>
+          Ce projet m'a permis de mieux comprendre le fonctionnement des bases
+          de données relationnelles, les relations entre plusieurs tables et
+          l'utilisation de SQL.
+        </p>
+
+        <p>
+          J'ai également pu approfondir mes connaissances en Python en apprenant
+          à connecter un programme à une base de données et à générer du contenu
+          HTML de manière dynamique.
+        </p>
+      </section>
+
+      <a href="../projects.html" class="bottom-link">← Back to Projects</a>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 - Eguzki Bailli-Ayrault. Tous droits réservés.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,120 @@
+
+/* PAGE GÉNÉRALE */
+
+body {
+  font-family: "Google Sans", sans-serif;
+  background-color: beige;
+  color: #222222;
+  margin: 0;
+  min-height: 100vh; /*pour prendre 100% de la page du navigateur */
+  display: flex;
+  flex-direction: column; /* pour mettre les éléments par colonnes */
+}
+
+/* TITRES */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Bebas Neue", sans-serif;
+  line-height: 1.2;
+}
+
+/* HEADER */
+
+header {
+  text-align: center;
+  background-color: #222222;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+/* NAVIGATION */
+
+nav a {
+  text-decoration: none;
+  color: #222222;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #3b82f6;
+}
+
+/* CONTENU PRINCIPAL */
+
+main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 20px;
+  flex: 1;
+}
+
+/* Les trois blocs */
+
+main > div { /* > pour l'enfant direct div */
+  flex: 1;
+  min-width: 0;
+  height: 170px;
+  box-sizing: border-box;
+  border: 2px solid #222222;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+/* Bloc des boutons */
+
+main > div:last-child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Alignement des boutons */
+
+main > div:last-child ul {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+/* BOUTONS */
+
+button {
+  background-color: #5a5a55;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer; /* mets la main en tant que curseur */
+}
+
+button a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+button a:hover {
+  color: rgb(255, 255, 0);
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+}
